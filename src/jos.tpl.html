@@ -1063,10 +1063,10 @@ function renderBrain(){
         <div class="stat" style="background:var(--bg-elev)"><div class="v">${BR.totals.people}</div><div class="l">людей</div></div>
         <div class="stat" style="background:var(--bg-elev)"><div class="v">${fmt(BR.totals.w2w_docs,0)}</div><div class="l">документов W2W</div></div>
       </div>
-      <div class="ask"><div class="q"><input id="ask-in" placeholder="Спроси мозг: «что было с RIDO в октябре?»" list="ask-list"><button class="btn mint" onclick="JOS.ask()">Спросить</button></div>
+      <div class="ask"><div class="q"><input id="ask-in" placeholder="Спроси мозг: «где КП для Karvon?»" list="ask-list"><button class="btn mint" onclick="JOS.ask()">Спросить</button></div>
         <datalist id="ask-list">${BR.demo_questions.map(q=>`<option value="${esc(q.q)}">`).join('')}</datalist>
         <div class="a" id="ask-out"></div>
-        <div class="small muted" style="margin-top:8px">Демо-ответы из снимка. Живые ответы — в Claude с подключённым W2W Brain (MCP).</div></div>
+        <div class="small muted" style="margin-top:8px">Ищет по свежему индексу: КП, ТЗ, договоры, документы, проекты в Obsidian. Сложные вопросы — в Jay AI.</div></div>
     </div>
   </div>
 
@@ -2412,11 +2412,30 @@ const JOS = {
   applyEdit(){ const on = document.body.classList.contains('editing'); document.querySelectorAll('[data-e]').forEach(el => { el.contentEditable = on; if(on && !el._b){ el._b = 1; el.addEventListener('blur', () => { E.text[el.dataset.e] = el.innerHTML; save(); }); } }); },
   exportEdits(){ const blob = new Blob([JSON.stringify(E, null, 2)], {type:'application/json'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'jos7-edits.json'; a.click(); },
   resetEdits(){ if(!confirm('Сбросить все правки и галочки в этом браузере?')) return; E = {text:{}, done:{}}; save(); location.reload(); },
-  ask(){ const q = (document.getElementById('ask-in').value||'').toLowerCase().trim(); const out = document.getElementById('ask-out'); if(!q){ out.className='a'; return; }
-    const hit = BR.demo_questions.find(x => x.q.toLowerCase()===q) || BR.demo_questions.find(x => q.split(/\s+/).filter(w=>w.length>3).some(w => x.q.toLowerCase().includes(w) || x.a.toLowerCase().includes(w)));
-    const cl = BR.clients.find(c => q.includes(c.name.toLowerCase().split(' ')[0]));
+  ask(){ const raw = (document.getElementById('ask-in').value||'').trim(), q = raw.toLowerCase(); const out = document.getElementById('ask-out'); if(!q){ out.className='a'; return; }
     out.className = 'a on';
-    out.innerHTML = hit ? `${esc(hit.a)}<div class="tool">${esc(hit.tool)}</div>` : cl ? `<b>${esc(cl.name)}</b> — ${esc(cl.summary||'документов в снимке нет')}<div class="tool">get_entity("${esc(cl.id)}")</div>` : `В снимке нет готового ответа. Живой мозг ответил бы через <span class="mono">search("${esc(q)}")</span>.`; }
+    const hit = BR.demo_questions.find(x => x.q.toLowerCase()===q);
+    if(hit){ out.innerHTML = `${esc(hit.a)}<div class="tool">${esc(hit.tool)}</div>`; return; }
+    // live index (scripts/build_brain_index.py, rebuilt with every JOS refresh): KP folders, deliverables, vault projects, products
+    const STOP = new Set(['где','для','что','как','мне','про','это','все','всё','был','было','есть','покажи','найди','дай','скинь','лежит','лежат','the','where','what','for','and','with','по','о','об','с','в','на','и','а','мой','моё','мои']);
+    const KINDW = {'кп':'КП','kp':'КП','коммерческое':'КП','тз':'ТЗ','tz':'ТЗ','договор':'договор','контракт':'договор','демо':'демо','demo':'демо','mvp':'демо','видео':'видео','handoff':'handoff'};
+    const words = q.replace(/[«»"'?!.,:;()]/g,' ').split(/\s+/).filter(w => w && !STOP.has(w));
+    const want = words.map(w => KINDW[w]).filter(Boolean), terms = words.filter(w => !KINDW[w] && w.length > 1);
+    const IX = (D.brainIndex && D.brainIndex.items) || [];
+    const scored = IX.map(x => { const hay = (x.t+' '+(x.x||'')+' '+(x.p||'')+' '+(x.s||'')).toLowerCase(); let sc = 0, all = true;
+        terms.forEach(t => { const st = t.length > 5 ? t.slice(0, t.length-2) : t; if(hay.includes(st)) sc += 3; else all = false; });
+        if(!terms.length) all = true;
+        if(want.length && want.includes(x.k)) sc += 4; if(x.k === 'папка' || x.k === 'проект в Obsidian' || x.k === 'продукт') sc += 1;
+        if(/\.(html|pdf|docx)$/i.test(x.p||'')) sc += 1;
+        return {x, sc: all && sc > (want.length && !terms.length ? 4 : 2) ? sc : 0}; })
+      .filter(r => r.sc > 0).sort((a, b) => b.sc - a.sc || (b.x.d||'').localeCompare(a.x.d||'')).slice(0, 8);
+    if(scored.length){
+      const cards = scored.filter(r => r.x.s).slice(0, 2).map(r => `<div style="margin:0 0 8px"><b>${esc(r.x.t)}</b> — ${esc(r.x.s)}</div>`).join('');
+      const list = scored.filter(r => !r.x.s).map(r => `<li style="margin:4px 0"><b>${esc(r.x.k)}</b> · ${esc(r.x.t)}${r.x.d ? ` <span class="muted">${esc(r.x.d)}</span>` : ''}<br><span class="mono small" style="word-break:break-all">${esc(r.x.p)}</span></li>`).join('');
+      out.innerHTML = `${cards}${list ? `<ul class="small" style="padding-left:18px;margin:0">${list}</ul>` : ''}<div class="tool">индекс от ${esc((D.brainIndex||{}).built||'')} · ${IX.length} документов</div>`; return; }
+    const loose = BR.demo_questions.find(x => q.split(/\s+/).filter(w=>w.length>3).some(w => x.q.toLowerCase().includes(w) || x.a.toLowerCase().includes(w)));
+    if(loose){ out.innerHTML = `${esc(loose.a)}<div class="tool">${esc(loose.tool)}</div>`; return; }
+    out.innerHTML = `Ничего не нашёл по «${esc(raw)}» в КП, документах и проектах. Спроси точнее (имя клиента) или задай вопрос в Jay AI — там отвечает живой Claude.`; }
 };
 /* panels: sales.html / instagram.html are encrypted with the same salt → "Remember me" unlocks them inside the frame.
    Local preview of *.plaintext.html loads the plaintext panels instead. */
