@@ -246,7 +246,10 @@ const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearT
 const BASE=Object.fromEntries(D.leads.map(l=>[l.id,l]));
 function allLeads(){const out=[];for(const id in BASE)out.push(lead(id));for(const id in E)if(E[id].lead&&!BASE[id])out.push(lead(id));return out}
 function lead(id){const b=BASE[id]||(E[id]&&E[id].lead)||{id};const e=E[id]||{};const f=e.fields||{};
- return Object.assign({},b,f,{id,st:e.st||b.st||'new',own:e.own||b.own||'',val:e.val??b.val??0,nxt:e.nxt||'',due:e.due||'',tags:e.tags||b.tags||[],tasks:e.tasks||[],at:e.at||b.created||''})}
+ return Object.assign({},b,f,{id,st:pickSt(e.st,b.st),own:e.own||b.own||'',val:e.val??b.val??0,nxt:e.nxt||'',due:e.due||'',tags:e.tags||b.tags||[],tasks:e.tasks||[],at:e.at||b.created||''})}
+/* 12-14: base stage comes from the real DMs (auto); a manager's stage wins only if it is further along or closed (won/lost) */
+const RK=Object.fromEntries(STAGES.map((s,i)=>[s.k,i]));
+function pickSt(m,a){if(!m)return a||'new';if(!a||m==='won'||m==='lost')return m;return RK[a]>RK[m]?a:m}
 const ent=id=>E[id]=E[id]||{};
 function touch(id){const e=ent(id);e.at=now();e.by=ME;return e}
 function log(id,k,t){(F[id]=F[id]||[]).push({at:now(),by:ME,k,t})}
