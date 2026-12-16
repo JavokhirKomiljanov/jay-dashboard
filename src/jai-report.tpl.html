@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jay OS — JAI-бот: отчёт</title>
+<link rel="stylesheet" href="assets/w2w-v3.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('jos-theme')||'dark';addEventListener('storage',e=>{if(e.key==='jos-theme')document.documentElement.dataset.theme=e.newValue||'dark'})}catch(e){}</script>
+<style>
+:root{--fg:var(--ink);--mut:var(--label-3);--acc:var(--brand-ink);--bar:var(--brand-ink)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14.5px/1.5 var(--text)}
+.wrap{max-width:1120px;margin:0 auto;padding:18px 16px 40px;display:flex;flex-direction:column;gap:18px}
+h1{font-size:20px;margin:0}h2{font-size:12px;margin:0 0 8px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+.mut{color:var(--mut)}.small{font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.kpi,.card{background:var(--card);border:1px solid var(--sep);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow-1)}
+.kpi b{display:block;font-size:22px;font-variant-numeric:tabular-nums}.kpi span{font-size:12px;color:var(--mut)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bars{display:flex;align-items:flex-end;gap:4px;height:130px;padding-top:6px}
+.bars .c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+.bars .b{width:100%;background:var(--bar);border-radius:4px 4px 0 0;opacity:.85;min-height:2px}
+.bars .v{font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}.bars .l{font-size:10px;color:var(--mut);white-space:nowrap}
+.hrow{display:grid;grid-template-columns:minmax(120px,1.4fr) 3fr 70px;gap:10px;align-items:center;margin:5px 0;font-size:13.5px}
+.track{background:var(--bg);border-radius:999px;height:10px;overflow:hidden}.track i{display:block;height:100%;background:var(--bar);border-radius:999px}
+.num{text-align:right;font-variant-numeric:tabular-nums;color:var(--mut);font-size:12.5px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;color:var(--mut);font-weight:600;position:sticky;top:0;background:var(--card)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.tw{overflow-x:auto}
+.chip{font-size:11.5px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.st-failed,.st-stopped{color:var(--danger)}.res{color:var(--mut);font-size:12.5px}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+button,select,input{font:inherit;font-size:12.5px;border-radius:999px;border:1px solid var(--sep);background:var(--card);color:var(--fg);padding:6px 12px;min-height:32px}
+button[aria-pressed=true]{background:var(--ink-fill);border-color:var(--ink-fill);color:var(--on-ink)}input{min-width:200px}
+ul{margin:0;padding-left:18px}li{margin:3px 0}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}.hrow{grid-template-columns:1fr 1.4fr 56px}.hide-m{display:none}}
+</style></head><body><div class="wrap" id="app"></div>
+<script>
+const D = /*__DATA__*/{};
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fd = s => s ? s.slice(8,10)+'.'+s.slice(5,7) : '';
+const hm = m => m >= 60 ? (Math.floor(m/60)+' ч '+Math.round(m%60)+' мин') : (Math.round(m)+' мин');
+const CAT = Object.fromEntries((D.cats||[]).map(c => [c.k, c]));
+const ST = {cat:'', who:'', q:''};
+function hbars(list, val, lab, right){ const mx = Math.max(1, ...list.map(val));
+  return list.map(x => `<div class="hrow"><div>${lab(x)}</div><div class="track"><i style="width:${(val(x)/mx*100).toFixed(1)}%"></i></div><div class="num">${right(x)}</div></div>`).join(''); }
+function vbars(list){ const mx = Math.max(1, ...list.map(x => x[1]));
+  return `<div class="bars">${list.map(x => `<div class="c"><span class="v">${x[1]}</span><div class="b" style="height:${(x[1]/mx*100).toFixed(1)}%"></div><span class="l">${esc(x[0])}</span></div>`).join('')}</div>`; }
+function taskRows(){
+  const q = ST.q.toLowerCase();
+  const xs = D.tasks.filter(x => (!ST.cat || x.cat === ST.cat) && (!ST.who || x.who === ST.who) && (!q || (x.title+' '+x.proj+' '+x.res).toLowerCase().includes(q))).slice().reverse();
+  return `<div class="small mut" style="margin-bottom:6px">Показано ${xs.length} из ${D.tasks.length}</div><div class="tw"><table><tr><th>#</th><th>Дата</th><th>Кто</th><th>Задача · проект</th><th class="hide-m">Итог</th><th>Время</th></tr>${xs.map(x => `<tr>
+    <td class="n mut">${x.id}</td><td class="n">${fd(x.d)} <span class="mut">${x.t}</span></td><td>${esc(x.who)}</td>
+    <td><b>${esc(x.title)}</b><div class="small mut">${CAT[x.cat] ? CAT[x.cat].e : ''} ${esc(x.proj)}${x.status !== 'done' ? ` · <span class="st-${x.status}">${esc(x.status)}</span>` : ''}</div></td>
+    <td class="res hide-m">${esc(x.res)}</td><td class="n">${x.min ? hm(x.min) : '—'}<div class="small mut">${x.runs} запуск.</div></td></tr>`).join('')}</table></div>`; }
+function render(){
+  const k = D.kpi, who = D.who || [];
+  let h = `<div><h1>JAI-бот — что приходило и чем был занят</h1><div class="mut small">Период ${fd(D.first)}.${D.first.slice(0,4)} – ${fd(D.last)}.${D.last.slice(0,4)} · собрано ${esc(D.built)} · источник: журнал агента бота (каждый запуск) + карточки задач (с 17.11). Ничего не оценено «на глаз»: время = фактическая работа агента.</div></div>`;
+  h += `<div class="kpis"><div class="kpi"><b>${k.runs}</b><span>запусков агента всего</span></div><div class="kpi"><b>${k.tasks}</b><span>задач с карточкой (с 17.11)</span></div>
+    <div class="kpi"><b>${k.hours} ч</b><span>чистой работы агента</span></div><div class="kpi"><b>${k.people}</b><span>человек писали в бот</span></div>
+    <div class="kpi"><b>${k.errors}</b><span>запусков с ошибкой</span></div><div class="kpi"><b>${k.stopped}</b><span>остановлено 🛑</span></div></div>`;
+  h += `<div class="grid2"><div class="card"><h2>Запуски по неделям (с понедельника)</h2>${vbars(D.weeks.map(w => [fd(w[0]), w[1]]))}</div>
+    <div class="card"><h2>Часы работы по неделям</h2>${vbars(D.weeks.map(w => [fd(w[0]), w[2]]))}</div></div>`;
+  h += `<div class="grid2"><div class="card"><h2>Кто писал</h2>${hbars(who, x => x[1], x => `<b>${esc(x[0])}</b>`, x => `${x[1]} / ${x[2]}`)}<div class="small mut">запусков / задач с карточкой</div></div>
+    <div class="card"><h2>Модели</h2>${hbars(D.models, x => x[1], x => esc(x[0]), x => x[1])}<h2 style="margin-top:12px">Когда пишут (час дня)</h2>${vbars(D.hours.map((n,i) => [i, n]))}</div></div>`;
+  h += `<div class="card"><h2>Направления — ${D.tasks.length} задач с 17.11</h2>${hbars(D.cats, c => c.n, c => `${c.e} ${esc(c.name)}`, c => `${c.n} · ${hm(c.min)}`)}<div class="small mut">задач · время работы агента</div></div>`;
+  h += `<div class="card"><h2>Проекты (по времени работы)</h2><div class="tw"><table><tr><th>Проект</th><th>Задач</th><th>Время</th><th class="hide-m">Кто</th><th>Период</th></tr>${D.projects.map(p => `<tr><td>${CAT[p.cat] ? CAT[p.cat].e : ''} <b>${esc(p.name)}</b></td><td class="n">${p.n}</td><td class="n">${hm(p.min)}</td><td class="hide-m small">${esc(p.who)}</td><td class="n small">${fd(p.first)}${p.last !== p.first ? '–'+fd(p.last) : ''}</td></tr>`).join('')}</table></div></div>`;
+  h += `<div class="card"><h2>Самые долгие задачи</h2><div class="tw"><table><tr><th>Задача</th><th>Кто</th><th>Дата</th><th>Время</th></tr>${D.top.map(x => `<tr><td><b>${esc(x.title)}</b><div class="small mut">${esc(x.proj)}</div></td><td>${esc(x.who)}</td><td class="n">${fd(x.d)}</td><td class="n">${hm(x.min)}</td></tr>`).join('')}</table></div></div>`;
+  h += `<div class="card"><h2>До 17.11 (карточек ещё не было) — ${k.pre_runs} запусков, ${k.pre_hours} ч</h2><ul>${D.pre_themes.map(t => `<li><b>${esc(t[0])}</b> — ${esc(t[1])}</li>`).join('')}</ul><div class="small mut" style="margin-top:6px">Темы выписаны вручную из журнала запусков; точные счётчики есть только с 17.11.</div></div>`;
+  h += `<div class="card"><h2>Все задачи</h2><div class="filters"><button data-cat="" aria-pressed="${!ST.cat}">Все</button>${D.cats.map(c => `<button data-cat="${c.k}" aria-pressed="${ST.cat===c.k}">${c.e} ${c.n}</button>`).join('')}</div>
+    <div class="filters"><select id="who"><option value="">Все люди</option>${who.map(w => `<option ${ST.who===w[0]?'selected':''}>${esc(w[0])}</option>`).join('')}</select><input id="q" placeholder="Поиск: Karvon, КП, монтаж…" value="${esc(ST.q)}"></div><div id="tl">${taskRows()}</div></div>`;
+  h += `<div class="small mut">Время у ${k.no_dur} запусков в журнале битое (ноябрьский сбой счётчика) — они в часах не учтены. Обновить: <code>python scripts/build_jai_report.py --publish</code></div>`;
+  document.getElementById('app').innerHTML = h; post();
+}
+function post(){ try { parent.postMessage({jos: 'h', page: 'jai-report', h: document.documentElement.scrollHeight}, '*'); } catch (e) {} }
+document.addEventListener('click', e => { const b = e.target.closest('button[data-cat]'); if (!b) return; ST.cat = b.dataset.cat; render(); });
+document.addEventListener('change', e => { if (e.target.id === 'who') { ST.who = e.target.value; document.getElementById('tl').innerHTML = taskRows(); post(); } });
+document.addEventListener('input', e => { if (e.target.id === 'q') { ST.q = e.target.value; document.getElementById('tl').innerHTML = taskRows(); post(); } });
+render();
+</script></body></html>
