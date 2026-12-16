@@ -1,0 +1,240 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//W2W//Event Radar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🎯 Ивенты для продаж
+X-WR-TIMEZONE:Asia/Tashkent
+X-WR-CALDESC:IT/бизнес-мероприятия Узбекистан
+ а, где можно взять лидов. Обновляет Ивен
+ т-Радар раз в неделю.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:779b2dd25b74@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:· AI-хакатон Zero to One (Stanbase × Founders Hub)
+LOCATION:Founders Hub\, Ташкент
+DESCRIPTION:Шанс лидов: 2/5 · хакатон · по регис
+ трации · бесплатно (призовой фонд 48 млн 
+ сум)\nКто в зале: AI-разработчики\, фаундер
+ ы\, команды до 3 человек\nПочему: Молодые A
+ I-команды и фаундеры: возможные партнёры
+  и субподрядчики.\nЧто делать: Прийти на 
+ финальные питчи\, познакомиться с сильн
+ ыми командами и экспертами.\nКак попасть
+ : Приём заявок закончился 14.12. Уточнить у
+  организаторов\, есть ли места.\nОрганиза
+ тор: Stanbase\, Founders Hub\; ген. партнёр Higgsfield\nhttp
+ s://t.me/startupchoyxona
+TRANSP:TRANSPARENT
+URL:https://t.me/startupchoyxona
+END:VEVENT
+BEGIN:VEVENT
+UID:1d4a20b4a592@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:🤝 Open Data Challenge (хакатон по открытым д
+ анным)
+LOCATION:New Uzbekistan University\, Ташкент
+DESCRIPTION:Шанс лидов: 3/5 · хакатон · по регис
+ трации\nКто в зале: Разработчики и студе
+ нты\, представители госсектора и бизнес
+ а\nПочему: Есть треки «Госсектор» и «Биз
+ нес»: можно выйти на госзаказчиков данн
+ ых.\nЧто делать: Нетворкинг с представит
+ елями госорганов\; предложить пилот по д
+ анным и аналитике.\nКак попасть: Регистр
+ ация индивидуально или командой до 3 чел
+ овек. Вебинары идут с 14.12.\nОрганизатор: п
+ о анонсу: ежегодный хакатон\; в прошлые г
+ оды IT Park\, ОБСЕ\, Статагентство\, Антикорр
+ упционное агентство\nhttps://t.me/startupchoyxona
+TRANSP:TRANSPARENT
+URL:https://t.me/startupchoyxona
+END:VEVENT
+BEGIN:VEVENT
+UID:ce094af638f7@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270130
+SUMMARY:🎯 Международный управленческий фо
+ рум (HR и управление командами)
+LOCATION:Конференц-зал Министерства цифров
+ ых технологий (по данным агрегатора)\, Та
+ шкент
+DESCRIPTION:Шанс лидов: 4/5 · форум · платный\nК
+ то в зале: HR-директора\, руководители ком
+ паний и команд\nПочему: Руководители\, от
+ вечающие за процессы и персонал: хороши
+ й заход с автоматизацией.\nЧто делать: Не
+ творкинг с директорами\; тема «AI-агенты 
+ вместо рутины в HR и операционке».\nКак по
+ пасть: Даты и место взяты из агрегатора\,
+  сверить на imforum.org и зарегистрироваться.
+ \nОрганизатор: Международное сообщество
+  практиков развития «ПиР»\nhttps://expomap.ru/en/co
+ nference/mezhdunarodnyj-upravlencheskij-forum/
+TRANSP:TRANSPARENT
+URL:https://expomap.ru/en/conference/mezhdunarodnyj-upravlencheskij-forum/
+END:VEVENT
+BEGIN:VEVENT
+UID:7491045b4358@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:· Форум «Сады Узбекистана и СНГ» (са
+ доводство)
+LOCATION:Ташкент
+DESCRIPTION:Шанс лидов: 2/5 · форум · платный\nК
+ то в зале: Владельцы агробизнеса\, садов
+ оды\, переработчики\nПочему: Агробизнес: 
+ потенциальные клиенты на учёт\, CRM и авто
+ матизацию.\nЧто делать: Нетворкинг с вла
+ дельцами хозяйств\; кейс автоматизации 
+ учёта.\nКак попасть: Узнать у организато
+ ров условия участия\; источник указывае
+ т только дату.\nОрганизатор: не подтверж
+ дён\nhttps://www.cantonfair.net/event/80726-orchards-of-uzbekistan-and
+ -cis
+TRANSP:TRANSPARENT
+URL:https://www.cantonfair.net/event/80726-orchards-of-uzbekistan-and-cis
+END:VEVENT
+BEGIN:VEVENT
+UID:0a9f055e435f@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270313
+SUMMARY:🔥 Samarkand Global Banking Forum 2027
+LOCATION:Silk Road Samarkand\, Самарканд
+DESCRIPTION:Шанс лидов: 5/5 · форум · платный\nК
+ то в зале: До 7000 участников: 200+ банков\, 100
+ + финтех-компаний\, 50+ спикеров\nПочему: Т
+ оп-менеджмент банков и финтеха с бюджет
+ ами на AI\, CRM и автоматизацию.\nЧто делать:
+  Нетворкинг с банками\; 12 марта — демо фи
+ нтех-решений\, подать заявку на демо или 
+ стенд.\nКак попасть: Узнать у организато
+ ров\, как регистрироваться и участвоват
+ ь в демо. Свой поиск форум не подтвердил.
+ \nОрганизатор: Официальный партнёр — Ас
+ социация банков Узбекистана\nhttps://t.me/startu
+ pchoyxona
+TRANSP:TRANSPARENT
+URL:https://t.me/startupchoyxona
+END:VEVENT
+BEGIN:VEVENT
+UID:82684b804e81@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:🤝 UzBuild 2027 (строительная выставка) + B
+ uildTech
+LOCATION:Узэкспоцентр\, Ташкент
+DESCRIPTION:Шанс лидов: 3/5 · выставка · по реги
+ страции\nКто в зале: Застройщики\, подряд
+ чики\, поставщики стройматериалов\nПоче
+ му: Застройщики и поставщики: CRM\, учёт и A
+ I-смета\, как у DOMPLAN.\nЧто делать: Обход сте
+ ндов\, разговоры с владельцами девелопе
+ ров\; предложить CRM и AI-сметы.\nКак попаст
+ ь: Регистрация посетителя на uzbuild.uz. Даты
+  сверить с организатором.\nОрганизатор: I
+ teca Exhibitions\nhttps://expomap.ru/en/expo/uzbuild/2027/mar/
+TRANSP:TRANSPARENT
+URL:https://expomap.ru/en/expo/uzbuild/2027/mar/
+END:VEVENT
+BEGIN:VEVENT
+UID:e61415596061@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:🤝 UzTechTransExpo 2027 (спецтехника\, трансп
+ орт\, логистика)
+LOCATION:Узэкспоцентр\, Ташкент
+DESCRIPTION:Шанс лидов: 3/5 · выставка · по реги
+ страции\nКто в зале: Логистические и тра
+ нспортные компании\, дилеры техники\nПоч
+ ему: Логисты и автопарки: автоматизация 
+ диспетчеризации и учёта.\nЧто делать: Не
+ творкинг с владельцами логистических к
+ омпаний.\nКак попасть: Дата только в агре
+ гаторе: проверить на официальном сайте 
+ и зарегистрироваться как посетитель.\nО
+ рганизатор: International Expo Group\nhttps://expomap.ru/expo/u
+ ztechtransexpo/
+TRANSP:TRANSPARENT
+URL:https://expomap.ru/expo/uztechtransexpo/
+END:VEVENT
+BEGIN:VEVENT
+UID:addb8dbbe13f@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:🎯 INNOPROM. Central Asia 2027
+LOCATION:не объявлено\, Ташкент
+DESCRIPTION:Шанс лидов: 4/5 · выставка · по реги
+ страции\nКто в зале: Промышленники\, госз
+ аказчики\, делегации из 35+ стран\nПочему: 
+ Директора заводов и чиновники: цифровиз
+ ация производства\, AI\, автоматизация.\nЧ
+ то делать: Нетворкинг на пленарке и стен
+ дах\; предлагать AI-агентов и автоматизац
+ ию производству.\nКак попасть: Регистрац
+ ия посетителя на официальном сайте INNOPROM
+ \; детали пока не объявлены.\nОрганизатор
+ : Организаторы INNOPROM\; сообщила торгпредс
+ тво России в Узбекистане\nhttps://www.uzdaily.uz/en/
+ innoprom-to-return-to-uzbekistan-in-april-2027/
+TRANSP:TRANSPARENT
+URL:https://www.uzdaily.uz/en/innoprom-to-return-to-uzbekistan-in-april-2
+ 027/
+END:VEVENT
+BEGIN:VEVENT
+UID:69f2117e1926@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:🎯 Retail Show Central Asia 2027
+LOCATION:Узэкспоцентр\, Ташкент
+DESCRIPTION:Шанс лидов: 4/5 · выставка · по реги
+ страции\nКто в зале: Ритейлеры\, поставщи
+ ки оборудования и технологий для торгов
+ ли\nПочему: Владельцы розницы: CRM\, автома
+ тизация\, AI-аналитика продаж.\nЧто делать
+ : Нетворкинг с владельцами сетей\; демо CR
+ M и автоматизации для розницы.\nКак попас
+ ть: Дата только по Expomap: сверить с органи
+ затором и зарегистрироваться.\nОрганиза
+ тор: не подтверждён\nhttps://expomap.ru/en/expo/retail-sh
+ ow-central-asia/
+TRANSP:TRANSPARENT
+URL:https://expomap.ru/en/expo/retail-show-central-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:1375b83136d8@event-radar.w2w
+DTSTAMP:20261216T190637Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:🔥 ПЛАС-Форум Digital Uzbekistan 2027
+LOCATION:International Hotel (по данным агрегатора)\, 
+ Ташкент
+DESCRIPTION:Шанс лидов: 5/5 · форум · платный\nК
+ то в зале: Банки\, платёжные компании\, фи
+ нтех\, госструктуры цифровизации\nПочем
+ у: Банки и госзаказчики по цифровизации:
+  бюджеты на AI и автоматизацию.\nЧто делат
+ ь: Нетворкинг\; попробовать слот спикера
+  или стенд с кейсом AI-агентов.\nКак попас
+ ть: Единственный источник — агрегатор. 
+ Написать организаторам про участие.\nОр
+ ганизатор: PLUS Event (ПЛАС)\nhttps://expomap.ru/en/conferen
+ ce/mezhdunarodnyj-plas-forum-digital-uzbekistan/
+TRANSP:TRANSPARENT
+URL:https://expomap.ru/en/conference/mezhdunarodnyj-plas-forum-digital-uz
+ bekistan/
+END:VEVENT
+END:VCALENDAR
