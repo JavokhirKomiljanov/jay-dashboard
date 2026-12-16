@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jay OS — Активность</title>
+<link rel="stylesheet" href="assets/w2w-v3.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('jos-theme')||'dark';addEventListener('storage',e=>{if(e.key==='jos-theme')document.documentElement.dataset.theme=e.newValue||'dark'})}catch(e){}</script>
+<style>
+:root{--fg:var(--ink);--mut:var(--label-3);--acc:var(--brand-ink);--bar:var(--brand-ink)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14.5px/1.5 var(--text)}
+.wrap{max-width:1120px;margin:0 auto;padding:18px 16px 40px;display:flex;flex-direction:column;gap:18px}
+h1{font-size:20px;margin:0}h2{font-size:12px;margin:0 0 8px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+.mut{color:var(--mut)}.small{font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.kpi,.card{background:var(--card);border:1px solid var(--sep);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow-1)}
+.kpi b{display:block;font-size:22px;font-variant-numeric:tabular-nums}.kpi span{font-size:12px;color:var(--mut)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bars{display:flex;align-items:flex-end;gap:4px;height:130px;padding-top:6px}
+.bars .c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+.bars .b{width:100%;background:var(--bar);border-radius:4px 4px 0 0;opacity:.85;min-height:2px}
+.bars .v{font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}.bars .l{font-size:10px;color:var(--mut);white-space:nowrap}
+.hrow{display:grid;grid-template-columns:minmax(120px,1.4fr) 3fr 70px;gap:10px;align-items:center;margin:5px 0;font-size:13.5px}
+.track{background:var(--bg);border-radius:999px;height:10px;overflow:hidden}.track i{display:block;height:100%;background:var(--bar);border-radius:999px}
+.num{text-align:right;font-variant-numeric:tabular-nums;color:var(--mut);font-size:12.5px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;color:var(--mut);font-weight:600;position:sticky;top:0;background:var(--card)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.tw{overflow-x:auto}
+.chip{font-size:11.5px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.st-failed,.st-stopped{color:var(--danger)}.res{color:var(--mut);font-size:12.5px}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+button,select,input{font:inherit;font-size:12.5px;border-radius:999px;border:1px solid var(--sep);background:var(--card);color:var(--fg);padding:6px 12px;min-height:32px}
+button[aria-pressed=true]{background:var(--ink-fill);border-color:var(--ink-fill);color:var(--on-ink)}input{min-width:200px}
+ul{margin:0;padding-left:18px}li{margin:3px 0}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}.hrow{grid-template-columns:1fr 1.4fr 56px}.hide-m{display:none}}
+.heat{display:grid;grid-template-rows:repeat(7,12px);grid-auto-flow:column;grid-auto-columns:12px;gap:3px;overflow-x:auto;padding-bottom:4px}
+.heat i{display:block;width:12px;height:12px;border-radius:3px;background:var(--line)}
+.pm{display:grid;grid-template-columns:repeat(12,1fr);gap:2px}.pm i{display:block;height:14px;border-radius:3px;background:var(--bar)}
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.verdict .card b{font-size:18px}
+.good{color:var(--brand-ink)}.bad{color:var(--danger)}
+</style></head><body><div class="wrap" id="app"></div>
+<script>
+const D = /*__DATA__*/{};
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MN = ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
+const MF = ['январь','февраль','март','апрель','май','июнь','июль','август','сентябрь','октябрь','ноябрь','декабрь'];
+const mn = m => MN[+m.slice(5,7)-1], mf = m => m ? MF[+m.slice(5,7)-1] : '—';
+const fd = s => s ? s.slice(8,10)+'.'+s.slice(5,7) : '';
+function hbars(list, val, lab, right){ const mx = Math.max(1, ...list.map(val));
+  return list.map(x => `<div class="hrow"><div>${lab(x)}</div><div class="track"><i style="width:${(val(x)/mx*100).toFixed(1)}%"></i></div><div class="num">${right(x)}</div></div>`).join(''); }
+function vbars(list){ const mx = Math.max(1, ...list.map(x => x[1]));
+  return `<div class="bars">${list.map(x => `<div class="c"><span class="v">${x[1]}</span><div class="b" style="height:${(x[1]/mx*100).toFixed(1)}%"></div><span class="l">${esc(x[0])}</span></div>`).join('')}</div>`; }
+function heat(){
+  const map = Object.fromEntries(D.heat), mx = Math.max(1, ...D.heat.map(x => x[1]));
+  const s = new Date(D.year+'-01-01T00:00:00'), e = new Date(); let h = '';
+  for (let i = 0; i < (s.getDay()+6)%7; i++) h += '<i style="visibility:hidden"></i>';
+  for (let d = new Date(s); d <= e; d.setDate(d.getDate()+1)) {
+    const k = d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'), v = map[k]||0;
+    h += `<i title="${fd(k)}: ${v}" style="${v ? `background:var(--bar);opacity:${(0.25+0.75*Math.sqrt(v/mx)).toFixed(2)}` : ''}"></i>`; }
+  return `<div class="heat">${h}</div>`; }
+function render(){
+  const k = D.kpi, M = D.months, best = M.find(r => r.m === k.best), worst = M.find(r => r.m === k.worst);
+  const ranked = M.filter(r => r.prompts).slice().sort((a,b) => b.score - a.score);
+  let h = `<div><h1>📈 Активность ${D.year} — как я работал</h1><div class="mut small">Собрано ${esc(D.built)} · считаются только мои сообщения Claude: Claude Code на ноутбуке (синк сессий в Obsidian), Claude Code на сервере и JAI-бот в Telegram. Сообщения агентов по расписанию — отдельно. Ничего не оценено «на глаз».</div></div>`;
+  h += `<div class="kpis"><div class="kpi"><b>${k.prompts}</b><span>моих промптов за год</span></div><div class="kpi"><b>${k.sessions}</b><span>сессий / чатов с Claude</span></div>
+    <div class="kpi"><b>${k.days}</b><span>активных дней</span></div><div class="kpi"><b>${k.meet}</b><span>встреч с транскриптом</span></div>
+    <div class="kpi"><b>${k.agents}</b><span>запусков агентов (сами)</span></div><div class="kpi"><b>${fd(k.maxday[0])}</b><span>самый жаркий день · ${k.maxday[1]} промптов</span></div></div>`;
+  h += `<div class="verdict"><div class="card"><h2>Лучший месяц</h2><b class="good">${mf(k.best)}</b><div class="small mut">${best.prompts} промптов · ${best.days} акт. дней · индекс ${best.score}</div></div>
+    <div class="card"><h2>Слабее всего (апр–ноя, полные данные)</h2><b class="bad">${mf(k.worst)}</b><div class="small mut">${worst.prompts} промптов · ${worst.days} акт. дней · индекс ${worst.score}</div></div>
+    <div class="card"><h2>Топ-3 месяца</h2><b>${ranked.slice(0,3).map(r => mf(r.m)).join(' · ')}</b><div class="small mut">индекс = 70% объём промптов + 30% активные дни</div></div></div>`;
+  h += `<div class="grid2"><div class="card"><h2>Промпты по месяцам</h2>${vbars(M.map(r => [mn(r.m), r.prompts]))}</div>
+    <div class="card"><h2>Индекс активности (0–100)</h2>${vbars(M.map(r => [mn(r.m), r.score]))}</div></div>`;
+  h += `<div class="card"><h2>По месяцам — откуда работал</h2><div class="tw"><table><tr><th>Месяц</th><th class="n">Индекс</th><th class="n">Промпты</th><th class="n">Акт. дней</th><th class="n">Ноутбук</th><th class="n">JAI-бот</th><th class="n">Сервер</th><th class="n hide-m">Встречи</th><th class="n hide-m">Агенты</th></tr>
+    ${M.map(r => `<tr><td><b>${mf(r.m)}</b></td><td class="n"><b class="${r.m===k.best?'good':r.m===k.worst?'bad':''}">${r.score}</b></td><td class="n">${r.prompts}</td><td class="n">${r.days}</td><td class="n">${r.laptop}</td><td class="n">${r.jai}</td><td class="n">${r.server}</td><td class="n hide-m">${r.meet}</td><td class="n hide-m">${r.agents}</td></tr>`).join('')}</table></div>
+    <div class="small mut" style="margin-top:6px">Янв–мар: синк сессий в Obsidian только запускался — сессий мало, по 1 промпту на сессию, реальная работа была больше. Декабрь — неполный месяц.</div></div>`;
+  const mxp = Math.max(1, ...D.projects.flatMap(p => p.months));
+  h += `<div class="card"><h2>По проектам — сколько внимания (промпты)</h2>${hbars(D.projects, x => x.prompts, x => `<b>${esc(x.name)}</b><div class="small mut">${x.sess} сессий · пик: ${mf(x.top)}</div>`, x => x.prompts)}</div>`;
+  h += `<div class="card"><h2>Проекты × месяцы</h2><div class="tw"><table><tr><th>Проект</th>${MN.map(m => `<th style="text-align:center">${m}</th>`).join('')}</tr>${D.projects.map(p => `<tr><td class="small">${esc(p.name)}</td>${p.months.map(v => `<td title="${v}" style="padding:4px 2px"><div style="height:16px;border-radius:3px;background:var(--bar);opacity:${v ? (0.15+0.85*Math.sqrt(v/mxp)).toFixed(2) : 0}"></div></td>`).join('')}</tr>`).join('')}</table></div></div>`;
+  h += `<div class="card"><h2>Каждый день года</h2>${heat()}<div class="small mut">чем ярче — тем больше промптов в этот день</div></div>`;
+  h += `<div class="grid2"><div class="card"><h2>Дни недели</h2>${vbars(['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].map((d,i) => [d, D.weekday[i]]))}</div>
+    <div class="card"><h2>Часы (Ташкент, только сервер окт–дек)</h2>${vbars(D.hours.map((v,i) => [String(i), v]))}</div></div>`;
+  h += `<div class="card"><h2>Самые большие чаты года</h2><div class="tw"><table><tr><th>Дата</th><th>Чат</th><th class="hide-m">Проект</th><th class="n">Промптов</th></tr>${D.chats.map(c => `<tr><td class="n">${fd(c.d)}</td><td><b>${esc(c.title)}</b><div class="small mut">${esc(c.src)}</div></td><td class="hide-m small">${esc(c.p)}</td><td class="n">${c.prompts}</td></tr>`).join('')}</table></div></div>`;
+  h += `<div class="small mut">Wispr Flow: в облаке Wispr нет встреч и заметок, а история диктовки хранится только в приложении на ноутбуке — поэтому голос учтён через промпты, которые он надиктовал. Проект определяется по ключевым словам первой фразы чата.</div>`;
+  document.getElementById('app').innerHTML = h; }
+render();
+</script></body></html>
