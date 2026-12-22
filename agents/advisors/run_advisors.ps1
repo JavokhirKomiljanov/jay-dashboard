@@ -39,5 +39,9 @@ $addDirs = @(); foreach ($d in $dirs) { $addDirs += "--add-dir"; $addDirs += $d 
 # 11-17: PS 5.1 piped the prompt in the ANSI codepage -> claude got "?" instead of Cyrillic (cos-16)
 $OutputEncoding = [System.Text.UTF8Encoding]::new($false)
 [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+# 12-22: under EAP=Stop the first stderr line of claude (e.g. "sign-in ends soon" warning) killed the script with code 1 and no log
+$ErrorActionPreference = "Continue"
 $prompt | & claude -p --model $Model --permission-mode acceptEdits --allowedTools "Bash(python:*)" "Bash(python3:*)" "Bash(py:*)" "WebFetch" "Read" "Glob" "Grep" "Edit" "Write" "mcp__claude_ai_Google_Calendar__list_events" --output-format text @addDirs 2>&1 | Tee-Object -FilePath $log
-if (-not (Test-Path "$out\$date.md")) { Write-Warning "advisor $Advisor produced no page; see $log" }
+$rc = $LASTEXITCODE
+if (-not (Test-Path "$out\$date.md")) { Write-Warning "advisor $Advisor produced no page; see $log"; exit 1 }
+exit $rc
