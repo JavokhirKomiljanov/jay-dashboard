@@ -1468,7 +1468,21 @@ function meSave(){ M.dirty = true; M.ver = (M.ver || 0) + 1;
   meBadge(); meQueue(); }
 function meStatus(txt, cls){ meSync = [txt, cls]; const el = document.getElementById('me-sync'); if(el){ el.textContent = txt; el.className = 'pill ' + cls; } }
 function meQueue(){ if(!MSYNC) return; clearTimeout(meTimer); meStatus('⏳ сохраняю…','warn'); meTimer = setTimeout(mePush, 900); }
-async function meApi(body){ const r = await fetch(MSYNC.url, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(Object.assign({secret: MSYNC.secret, ns: 'me'}, body))}); if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+// 12-23: lossless packing at the bridge boundary (Apps Script storage is ~500 KB for everything). Same as jay-finance-relay/mestore.py — keep in sync.
+const ME_ARCH_DAYS = 45, ME_BULK_U = 1792236067061, meHumo = t => String(t.id || '').startsWith('humo-');
+const meSlim = t => { t = {...t}; if(t.x === 0) delete t.x; if(t.c === 'UZS') delete t.c; if(meHumo(t)){ if(t.src === 'humo') delete t.src; if(t.u === ME_BULK_U) delete t.u; } return t; };
+const meFull = t => ({x: 0, c: 'UZS', ...(meHumo(t) ? {src: 'humo', u: ME_BULK_U} : {}), ...t});
+const meZip = async (bytes, S) => new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(S)).arrayBuffer());
+async function meUnpack(st){ st = {...st}; const z = st.zx; delete st.zx; let tx = (st.tx || []).map(meFull);
+  if(z){ const skip = new Set([...tx.map(t => t.id), ...(st.deleted || [])]), raw = await meZip(Uint8Array.from(atob(z), c => c.charCodeAt(0)), new DecompressionStream('deflate'));
+    tx = tx.concat(JSON.parse(new TextDecoder().decode(raw)).filter(t => !skip.has(t.id)).map(meFull)); }
+  st.tx = tx; return st; }
+async function mePack(st){ st = await meUnpack(st); if(typeof CompressionStream === 'undefined') return {...st, tx: st.tx.map(meSlim)};
+  const cut = isoOf(new Date(Date.now() - ME_ARCH_DAYS * 864e5)), isOld = t => (t.d || '9') < cut, old = st.tx.filter(isOld).map(meSlim);
+  st.tx = st.tx.filter(t => !isOld(t)).map(meSlim);
+  if(old.length){ const b = await meZip(new TextEncoder().encode(JSON.stringify(old)), new CompressionStream('deflate')); let s = ''; for(let i = 0; i < b.length; i += 8192) s += String.fromCharCode(...b.subarray(i, i + 8192)); st.zx = btoa(s); }
+  return st; }
+async function meApi(body){ const r = await fetch(MSYNC.url, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(Object.assign({secret: MSYNC.secret, ns: 'me'}, body.state ? {...body, state: await mePack(body.state)} : body))}); if(!r.ok) throw new Error('HTTP ' + r.status); const j = await r.json(); if(j.state) j.state = await meUnpack(j.state); return j; }
 function meMerge(srv, loc){
   const del = [...new Set([...(srv.deleted || []), ...(loc.deleted || [])])];
   const arr = k => { const map = new Map(); (srv[k] || []).forEach(r => map.set(r.id, r));
