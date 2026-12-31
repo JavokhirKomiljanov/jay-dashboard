@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:779b2dd25b74@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261221
 SUMMARY:🤝 AI-хакатон Zero to One (Stanbase × Founders Hub)
@@ -33,7 +33,7 @@ URL:https://t.me/startupchoyxona
 END:VEVENT
 BEGIN:VEVENT
 UID:1d4a20b4a592@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261221
 SUMMARY:🤝 Open Data Challenge (хакатон по открытым д
@@ -55,7 +55,7 @@ URL:https://t.me/startupchoyxona
 END:VEVENT
 BEGIN:VEVENT
 UID:99f3fc540599@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🤝 Открытая лекция «HR-бюджет на язы
@@ -77,7 +77,7 @@ URL:https://www.spot.uz/ru/2026/12/18/hrxona/
 END:VEVENT
 BEGIN:VEVENT
 UID:a5cb62341eaa@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:· Хакатон «Общественная безопаснос
@@ -100,7 +100,7 @@ URL:https://t.me/startupchoyxona
 END:VEVENT
 BEGIN:VEVENT
 UID:1657780da91b@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261228
 SUMMARY:🤝 National AI Hackathon — большой финал
@@ -123,7 +123,7 @@ URL:https://t.me/itpark_uz
 END:VEVENT
 BEGIN:VEVENT
 UID:28413eee48fb@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261229
 SUMMARY:· CAEx Baraka Friday 2026 (большая распродажа)
@@ -144,7 +144,7 @@ URL:https://caexuzbekistan.com/events?language=en
 END:VEVENT
 BEGIN:VEVENT
 UID:f57c4ab1e75c@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART:20261226T100000Z
 DTEND:20261226T130000Z
 SUMMARY:🤝 Fuckup Talks: December Edition
@@ -167,7 +167,7 @@ URL:https://belong.events/event/fuckup-talks-december-edition-63fc6f88-9d
 END:VEVENT
 BEGIN:VEVENT
 UID:0f66e0daacf3@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270127
 SUMMARY:🤝 Open Data Challenge — хакатон (исправленн
@@ -193,7 +193,7 @@ URL:https://www.outsource.gov.uz/en/media/tashkent-will-host-open-data-ch
 END:VEVENT
 BEGIN:VEVENT
 UID:1461a1aaddf7@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270128
 SUMMARY:🤝 TFT Expo Winter 2027 — Ташкентская выстав
@@ -215,31 +215,31 @@ URL:https://expomap.ru/expo/city/tashkent/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ce094af638f7@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270130
-SUMMARY:🎯 Международный управленческий фо
- рум 2027
-LOCATION:Конференц-зал Минцифры\, ул. Мумино
- ва\, 7/2\, Ташкент
-DESCRIPTION:Шанс лидов: 4/5 · форум · платный · S
- tandard $450\, VIP $1 200\, Exclusive $1 800\, Speaker $2 500\nКто в 
- зале: собственники\, руководители\, HR-дир
- ектора\nПочему: Уточнение: цены и площад
- ка. Аудитория принимает решения о внедр
- ении. Часть страницы выглядит устаревше
- й.\nЧто делать: Нетворкинг: «второй мозг»
-  для онбординга и знаний. Узнать условия
-  тарифа Speaker.\nКак попасть: «Купить билет
- » на imforum.org\, затем оплата. Дедлайн не ука
- зан.\nОрганизатор: National Assessment Center (nac.ooo)\nht
- tp://imforum.org/
+SUMMARY:🔥 Международный управленческий фо
+ рум 2027: уточнение цены и площадки
+LOCATION:Конференц-зал Министерства цифров
+ ых технологий\, ул. Муминова\, 7/2\, Ташкент
+DESCRIPTION:Шанс лидов: 5/5 · конференция · пла
+ тный · Standard $450\, VIP $1200\, Exclusive $1800\, спикерс
+ кий $2500\nКто в зале: Собственники бизнеса
+ \, руководители компаний\, HR-директора\nП
+ очему: В зале собственники и директора\, 
+ тема про технологии и будущее управлени
+ я.\nЧто делать: VIP-нетворкинг или спикерс
+ кий слот: как AI-агенты и «второй мозг» ме
+ няют управление.\nКак попасть: Заявка че
+ рез форму на imforum.org. Дедлайн не указан\, д
+ о ивента 4 недели.\nОрганизатор: Сообщест
+ во практиков развития «ПиР»\nhttps://imforum.org/
 TRANSP:TRANSPARENT
-URL:http://imforum.org/
+URL:https://imforum.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:de68b66cf1e5@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:🤝 Хакатон «Общественная безопасно
@@ -264,7 +264,7 @@ URL:https://t.me/startupchoyxona
 END:VEVENT
 BEGIN:VEVENT
 UID:057fd0e0b6b1@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:🎯 NAG New Asia Growth Investment Forum 2027
@@ -287,7 +287,7 @@ URL:https://naginvest.com/en/insights/nag-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:3892a65c3166@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270426
 SUMMARY:🤝 Silk Road FinTech Incubator (уточнение: дедла
@@ -311,7 +311,7 @@ URL:https://www.spot.uz/ru/2026/12/12/plug-and-play
 END:VEVENT
 BEGIN:VEVENT
 UID:417180cb0a13@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270207
 SUMMARY:🤝 CAEx HoReCa & UzFPT 2027
@@ -332,7 +332,7 @@ URL:https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions/uzfpt.h
 END:VEVENT
 BEGIN:VEVENT
 UID:383df7383af5@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
 SUMMARY:· Tashkent Content Market 2027 (уточнение: беспла
@@ -359,7 +359,7 @@ URL:https://pc.uz/event/152699-tashkent-content-market-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:675f8ba3c78c@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:· Ignite //localhost — Tashkent (Global AI Community)
@@ -381,7 +381,7 @@ URL:https://globalai.community/e/7vndn17q
 END:VEVENT
 BEGIN:VEVENT
 UID:cd1e5f279da8@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:· Luxury Travel Mart Tashkent 2027
@@ -400,7 +400,7 @@ URL:https://expomap.ru/expo/luxury-travel-tashkent/
 END:VEVENT
 BEGIN:VEVENT
 UID:7491045b4358@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:· Форум «Сады Узбекистана и СНГ» (11-
@@ -422,30 +422,28 @@ URL:https://www.uzdaily.uz/en/tashkent-to-host-cis-horticulture-forum-in-
 END:VEVENT
 BEGIN:VEVENT
 UID:b1a54603711c@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270305
-SUMMARY:🎯 AgroPro Expo 2027
-LOCATION:SOF Expo\, Самарканд
-DESCRIPTION:Шанс лидов: 4/5 · выставка · по реги
- страции · Бесплатно для посетителей по 
- предварительной регистрации\nКто в зале
- : Фермеры\, агрокластеры\, производители\
- , банки\, лизинговые компании\nПочему: Со
- бственники агрокластеров и поставщики 
- техники: нужны учёт\, CRM и автоматизация.\
- nЧто делать: Нетворкинг по стендам\, демо
-  «второго мозга» и учёта для кластера\, в
- стречи с директорами.\nКак попасть: Зара
- нее зарегистрироваться посетителем на 
- сайте SOF Expo.\nОрганизатор: SOF Expo\nhttps://www.sofex
- po.uz/agropro-expo/
+SUMMARY:🤝 AgroPro Expo 2027 (Самарканд)
+LOCATION:SOF Expo (Джамбайский район)\, Самарканд
+DESCRIPTION:Шанс лидов: 3/5 · выставка · по реги
+ страции · вход для посетителей заявлен 
+ бесплатным\nКто в зале: Агробизнес\, диле
+ ры сельхозтехники\, фермерские хозяйств
+ а\nПочему: Агрокомпании и дилеры техники
+ : учёт\, продажи\, автоматизация\nЧто дела
+ ть: Однодневный выезд: обойти дилеров те
+ хники и крупные агрокластеры\nКак попас
+ ть: Пропуск посетителя на странице выст
+ авки\nОрганизатор: SOF Expo\nhttps://www.sofexpo.uz/ru/agr
+ opro-expo/
 TRANSP:TRANSPARENT
-URL:https://www.sofexpo.uz/agropro-expo/
+URL:https://www.sofexpo.uz/ru/agropro-expo/
 END:VEVENT
 BEGIN:VEVENT
 UID:0a9f055e435f@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270313
 SUMMARY:🔥 Samarkand Global Banking Forum 2027
@@ -466,27 +464,31 @@ URL:https://t.me/startupchoyxona
 END:VEVENT
 BEGIN:VEVENT
 UID:99213b1fff0c@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:🤝 V Tashkent Marketing Forum 2027
+SUMMARY:🤝 V Tashkent Marketing Forum 2027: продажи билето
+ в отмечены как закрытые
 LOCATION:AZIMUT Grand Hotel Tashkent\, Ташкент
 DESCRIPTION:Шанс лидов: 3/5 · конференция · пла
- тный · 600 000 сум\nКто в зале: маркетологи\, 
- коммерческие директора\, e-commerce\nПочему: 
- Уточнение: цена и площадка. Есть блок пр
- о digital и e-commerce\, можно выйти на заказчико
- в CRM.\nЧто делать: Нетворкинг: AI-агенты дл
- я обработки лидов и продаж.\nКак попасть:
-  Форма на сайте. Там же есть надпись «про
- дажа завершена»: уточнить до оплаты.\nОр
- ганизатор: marketing.uz\nhttps://tmf27.marketing.uz/
+ тный · 600 000 сум (на странице: «Продажа би
+ летов завершена»)\nКто в зале: Маркетоло
+ ги и руководители\; заявлено 1000+ участни
+ ков и 50+ спикеров\nПочему: Директора по м
+ аркетингу покупают CRM и автоматизацию п
+ родаж.\nЧто делать: Партнёрство или докл
+ ад про AI в продажах и CRM\; нетворкинг с ди
+ ректорами по маркетингу.\nКак попасть: Н
+ аписать организатору про партнёрство\, 
+ спикерство или дополнительные билеты.\n
+ Организатор: Маркетинговая ассоциация 
+ Узбекистана\nhttps://tmf27.marketing.uz/
 TRANSP:TRANSPARENT
 URL:https://tmf27.marketing.uz/
 END:VEVENT
 BEGIN:VEVENT
 UID:82684b804e81@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:🎯 UzBuild 2027 + BuildTech (28-я строительная в
@@ -507,7 +509,7 @@ URL:https://expomap.ru/expo/uzbuild/
 END:VEVENT
 BEGIN:VEVENT
 UID:349eaaef16c8@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎯 ICCI 2027 — международная конференц
@@ -529,7 +531,7 @@ URL:https://expomap.ru/conference/icci/
 END:VEVENT
 BEGIN:VEVENT
 UID:66ee5f2cc4d5@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART:20270317T100000Z
 DTEND:20270317T130000Z
 SUMMARY:🤝 Offshore Outsourcing Tour 2027 in Uzbekistan
@@ -550,7 +552,7 @@ URL:https://luma.com/tt3ci8n4
 END:VEVENT
 BEGIN:VEVENT
 UID:a5998d7c18a2@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270327
 SUMMARY:🤝 AgroWorld Uzbekistan 2027 (22-я выставка «Сель
@@ -572,7 +574,7 @@ URL:https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions/agrowor
 END:VEVENT
 BEGIN:VEVENT
 UID:fe42d643983c@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART:20270401T050000Z
 DTEND:20270401T120000Z
 SUMMARY:🎯 Логистика 360. Ташкент 2027
@@ -598,30 +600,30 @@ URL:https://logistics360.ru/event/01042027/
 END:VEVENT
 BEGIN:VEVENT
 UID:7ff7744a0080@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:🎯 Central Eurasian Venture Forum (CEVF) 2027
-LOCATION:JW Marriott Tashkent (по ссылке на карту\, уто
- чнить)\, Ташкент
-DESCRIPTION:Шанс лидов: 4/5 · форум · платный · E
- arly Bird: Light $99\, Silver $179\, Gold $229\, Investor $229\nКто в
-  зале: инвесторы\, корпорации\, предприни
- матели\, стартапы\nПочему: Корпорации\, ф
- онды и стартапы с деньгами в одном зале: 
- заказы на разработку и AI.\nЧто делать: Ку
- пить Gold\, заранее назначить встречи с ко
- рпорациями\; податься спикером по AI-аген
- там.\nКак попасть: Билеты на сайте. UzDaily (с
- ентябрь) писал\, что точную дату объявят 
- позже — перепроверить.\nОрганизатор: MOST 
- Holding (меморандум с IT Park)\nhttps://ventureforum.asia/ru
+SUMMARY:🤝 Central Eurasian Venture Forum (CEVF) 2027: добавлен
+ ы цены билетов
+LOCATION:JW Marriott Hotel Tashkent (по ссылке на карту)\,
+  Ташкент
+DESCRIPTION:Шанс лидов: 3/5 · форум · платный · E
+ arly Bird: Attendee $99\, Startup $149\, Business $179\, Investor $229\, 
+ VIP $399\nКто в зале: Инвесторы\, стартапы\, п
+ редприниматели\nПочему: Стартапы с день
+ гами и инвесторы: заказчики разработки 
+ и партнёры\nЧто делать: Нетворкинг\; пред
+ лагать разработку MVP и AI-модулей портфел
+ ьным компаниям\nКак попасть: Билет на ventu
+ reforum.asia\; перед оплатой проверить\, откры
+ т ли приём платежей\nОрганизатор: MOST\nhttps:
+ //ventureforum.asia/ru
 TRANSP:TRANSPARENT
 URL:https://ventureforum.asia/ru
 END:VEVENT
 BEGIN:VEVENT
 UID:e61415596061@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270409
 SUMMARY:🎯 UzTechTransExpo 2027 (спецтехника\, трансп
@@ -643,7 +645,7 @@ URL:https://expomap.ru/en/expo/uztechtransexpo/
 END:VEVENT
 BEGIN:VEVENT
 UID:c0efe5db4111@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270409
 SUMMARY:🎯 UzMetalMashExpo 2027 — выставка металлург
@@ -665,7 +667,7 @@ URL:https://expomap.ru/en/expo/uzmetalmashexpo/
 END:VEVENT
 BEGIN:VEVENT
 UID:fe2976d9154e@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270409
 SUMMARY:🤝 UzChemPlastExpo 2027 — выставка химическо
@@ -686,7 +688,7 @@ URL:https://expomap.ru/en/expo/uzchemplastexpo/
 END:VEVENT
 BEGIN:VEVENT
 UID:bbf7890b35a9@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270409
 SUMMARY:🎯 UzSecureExpo 2027 — технологии безопасн
@@ -708,7 +710,7 @@ URL:https://expomap.ru/en/expo/uzsecureexpo/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:69a1d0f9ce6e@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270409
 SUMMARY:🤝 UzMiningExpo 2027 (16-я выставка горной пр
@@ -731,7 +733,7 @@ URL:https://www.eventseye.com/fairs/f-uzminingexpo-15875-1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:3eb1650ef3f6@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270409
 SUMMARY:🤝 InterToolExpo 2027
@@ -752,7 +754,7 @@ URL:https://ieg.uz/
 END:VEVENT
 BEGIN:VEVENT
 UID:2f2894785f73@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:🤝 CCL 2027 Summit (телеком\, Carrier Community)
@@ -773,7 +775,7 @@ URL:https://carriercommunity.com/events/ccl-2027-summit/391
 END:VEVENT
 BEGIN:VEVENT
 UID:8851fab6b465@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270411
 SUMMARY:· World Edu 2027 Spring
@@ -794,7 +796,7 @@ URL:https://sofexpo.uz/en/exhibitions/
 END:VEVENT
 BEGIN:VEVENT
 UID:2be69dfb70b4@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
 SUMMARY:🎯 UzFood 2027 (пищевая промышленность)
@@ -815,7 +817,7 @@ URL:https://expomap.ru/expo/uzfood/
 END:VEVENT
 BEGIN:VEVENT
 UID:4d3c0eac7a4a@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
 SUMMARY:🤝 O'ZuPACK 2027 (упаковка)
@@ -837,7 +839,7 @@ URL:https://www.advantour.com/us/uzbekistan/tashkent/exhibitions/uzbekinp
 END:VEVENT
 BEGIN:VEVENT
 UID:7364285730af@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270416
 SUMMARY:· Hydropower Congress Central Asia and Caspian 2027
@@ -859,7 +861,7 @@ URL:https://expomap.ru/conference/hydropower-congress-central-asia-and-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:fab7d74e0754@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:🔥 CAWS — Central Asia Warehouse Summit\, Ташкент 2027
@@ -882,7 +884,7 @@ URL:https://caws.asia/en/uzbekistan/
 END:VEVENT
 BEGIN:VEVENT
 UID:02e9e467d922@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:· Deluxe Travel Market Ташкент 2027
@@ -901,7 +903,7 @@ URL:https://expomap.ru/expo/deluxe-travel-market-tashkent/
 END:VEVENT
 BEGIN:VEVENT
 UID:d272ab3989b3@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270420
 SUMMARY:🎯 Central Asian Franchising & Business Expo 2027
@@ -922,7 +924,7 @@ URL:https://expomap.ru/en/expo/central-asian-franchising-business-expo/20
 END:VEVENT
 BEGIN:VEVENT
 UID:addb8dbbe13f@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270422
 SUMMARY:🎯 INNOPROM. Central Asia 2027
@@ -945,7 +947,7 @@ URL:https://www.uzdaily.uz/en/innoprom-central-asia-exhibition-set-for-ap
 END:VEVENT
 BEGIN:VEVENT
 UID:c799a680e38d@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:🤝 Beauty Uzbekistan 2027
@@ -968,7 +970,7 @@ URL:https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions/beautyp
 END:VEVENT
 BEGIN:VEVENT
 UID:f9d17b5316d1@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:🎯 TIHE 2027 — 31-я выставка «Здравоохра
@@ -989,28 +991,28 @@ URL:https://iteca.uz/en/calendar-of-events
 END:VEVENT
 BEGIN:VEVENT
 UID:cf1c80c9bf85@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270422
-SUMMARY:🎯 Central Asian Franchising & Business Expo 2027
-LOCATION:Hyatt Regency Tashkent (по Expomap)\, Ташкент
+SUMMARY:🎯 Central Asian Franchising & Business Expo 2027 (даты в 
+ каталогах расходятся)
+LOCATION:Hyatt Regency Tashkent (по каталогу)\, Ташкент
 DESCRIPTION:Шанс лидов: 4/5 · выставка · по реги
- страции · вход бесплатный\nКто в зале: фр
- анчайзеры\, собственники сетей\, инвесто
- ры\nПочему: Исправление: 20–21 апреля\, а н
- е 18-го. Сетям нужны CRM\, контроль точек и б
- аза знаний.\nЧто делать: Нетворкинг с фра
- нчайзерами: «второй мозг» и AI-обучение п
- ерсонала для тиражирования сети.\nКак по
- пасть: Бесплатно\, регистрация заранее в
-  боте t.me/Uzfranchise_Frank_bot. Дедлайн не указан.\n
- Организатор: UzFranchise\nhttps://uzfranchise.uz/en/expo-2027/
+ страции · вход бесплатный\nКто в зале: Фр
+ анчайзеры\, предприниматели\, инвесторы\
+ , HoReCa\nПочему: Владельцам сетей нужны ста
+ ндартизация\, CRM и база знаний для франча
+ йзи\nЧто делать: Предлагать франчайзера
+ м «второй мозг» и CRM для сети\nКак попаст
+ ь: Уточнить у организатора: в части ката
+ логов стоит 18–19 апреля\nОрганизатор: UzFra
+ nchise\nhttps://expomap.ru/expo/central-asian-franchising-business-expo/
 TRANSP:TRANSPARENT
-URL:https://uzfranchise.uz/en/expo-2027/
+URL:https://expomap.ru/expo/central-asian-franchising-business-expo/
 END:VEVENT
 BEGIN:VEVENT
 UID:7b3f59acf9bc@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:🎯 Stomatology Uzbekistan 2027
@@ -1029,8 +1031,27 @@ TRANSP:TRANSPARENT
 URL:https://expomap.ru/expo/stomatology-uzbekistan/
 END:VEVENT
 BEGIN:VEVENT
+UID:3c87a23eb38c@event-radar.w2w
+DTSTAMP:20261231T033431Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:🎯 AptekaExpo Central Asia 2027
+LOCATION:CAEx (по TotalExpo)\, Ташкент
+DESCRIPTION:Шанс лидов: 4/5 · выставка · по реги
+ страции\nКто в зале: Аптечные сети\, фарм
+ дистрибьюторы\, производители\nПочему: А
+ птечным сетям и дистрибьюторам нужны уч
+ ёт\, прогноз спроса и CRM\nЧто делать: Совм
+ естить с TIHE в те же дни\; площадку провер
+ ить заранее\nКак попасть: Уточнить регис
+ трацию и площадку у организатора\nhttps://www
+ .totalexpo.ru/expo/7252.aspx
+TRANSP:TRANSPARENT
+URL:https://www.totalexpo.ru/expo/7252.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:a4ecb3e60917@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270424
 SUMMARY:🤝 Silk Road Fintech & Trading Expo 2027
@@ -1053,27 +1074,28 @@ URL:https://conferenceinc.net/event/silk-road-fintech-trading-expo-2027-t
 END:VEVENT
 BEGIN:VEVENT
 UID:69f2117e1926@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
-SUMMARY:🔥 Retail Show Central Asia 2027
-LOCATION:НВК «Узэкспоцентр»\, Ташкент
+SUMMARY:🔥 Retail Show Central Asia 2027: подтверждена пл
+ ощадка
+LOCATION:UzExpoCentre\, Ташкент
 DESCRIPTION:Шанс лидов: 5/5 · выставка · по реги
- страции\nКто в зале: Ритейлеры\, владельц
- ы сетей\, поставщики ритейл-технологий\n
- Почему: Собственники сетей — главные кл
- иенты на CRM\, лояльность и AI-аналитику.\nЧ
- то делать: Нетворкинг с ритейл-сетями\; д
- емо AI-агента для продаж и склада.\nКак по
- пасть: Регистрация посетителя\; одна стр
- аница дала 19–21 апр. — сверить.\nОрганиза
- тор: Hisern\nhttps://expomap.ru/en/expo/retail-show-central-asia/
+ страции\nКто в зале: Ритейлеры\, дистрибь
+ юторы\, поставщики торгового оборудован
+ ия\nПочему: Владельцы розничных сетей: и
+ м нужны CRM\, учёт и AI-агенты для продаж\nЧт
+ о делать: Обойти стенды сетей с демо AI-пр
+ одавца и CRM\; брать контакты директоров\n
+ Как попасть: Регистрация: retail-show-ca.com/registe
+ r\nОрганизатор: Hisern International (по каталогу)\n
+ https://www.retail-show-ca.com/
 TRANSP:TRANSPARENT
-URL:https://expomap.ru/en/expo/retail-show-central-asia/
+URL:https://www.retail-show-ca.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:34b61d974216@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:🤝 WoodTech & MebelExpo Uzbekistan 2027
@@ -1096,7 +1118,7 @@ URL:https://www.advantour.com/us/uzbekistan/tashkent/exhibitions/mebel-ex
 END:VEVENT
 BEGIN:VEVENT
 UID:610dada02bfd@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:🎯 TIHE 2027 — 31-я Ташкентская междунар
@@ -1117,29 +1139,28 @@ URL:https://tihe.uz/
 END:VEVENT
 BEGIN:VEVENT
 UID:08a123e0483c@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
-SUMMARY:🎯 TextileExpo Uzbekistan Spring 2027
-LOCATION:НВК «Узэкспоцентр»\, Ташкент
+SUMMARY:🎯 TextileExpo Uzbekistan Spring 2027 (исправление: 
+ 27–29 апреля\, не 18–20 мая)
+LOCATION:UzExpoCentre\, Ташкент
 DESCRIPTION:Шанс лидов: 4/5 · выставка · по реги
- страции\nКто в зале: владельцы и директо
- ра текстильных и швейных производств\nП
- очему: Исправление: 27–29 апреля\, а не 18 м
- ая (сайт Iteca и Expomap\; Advantour всё ещё пишет 18
- –20 мая). Фабрикам нужны CRM и учёт.\nЧто де
- лать: Обход стендов: учёт заказов и прои
- зводства\, AI-агент для экспортных заявок
- . Взять контакты директоров.\nКак попаст
- ь: E-Badge посетителя на сайте выставки\; ст
- енд — через форму бронирования.\nОргани
- затор: Iteca Exhibitions\nhttps://iteca.uz/
+ страции\nКто в зале: Текстильные произво
+ дители\, оптовики\, ритейлеры\, поставщик
+ и\nПочему: Собственники фабрик и экспорт
+ ёры: учёт производства\, CRM для оптовых п
+ родаж\nЧто делать: Нетворкинг у стендов 
+ фабрик\, предлагать экспортную CRM и AI-обр
+ аботку заявок\nКак попасть: Регистрация 
+ байера: textileexpo.uz/en/buyer_registration\nОрганизато
+ р: Iteca Exhibitions\nhttps://textileexpo.uz
 TRANSP:TRANSPARENT
-URL:https://iteca.uz/
+URL:https://textileexpo.uz
 END:VEVENT
 BEGIN:VEVENT
 UID:c53eaae50e71@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:🤝 Home Style & Gifts 2027
@@ -1158,33 +1179,57 @@ TRANSP:TRANSPARENT
 URL:https://expomap.ru/expo/home-style-gifts/
 END:VEVENT
 BEGIN:VEVENT
-UID:e46ac9697f73@event-radar.w2w
-DTSTAMP:20261228T184332Z
+UID:e6ba1e1847ed@event-radar.w2w
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270429
-DTEND;VALUE=DATE:20270430
-SUMMARY:🎯 IFN Uzbekistan Forum 2027
+DTEND;VALUE=DATE:20270503
+SUMMARY:· 25-й Азиатско-Океанийский конгресс
+  радиологов (AOCR 2027)
 LOCATION:Ташкент
+DESCRIPTION:Шанс лидов: 2/5 · конференция · по р
+ егистрации\nКто в зале: Врачи-радиологи 
+ из Азии и Океании\, медицинские организа
+ ции и поставщики\nПочему: Возможны руков
+ одители клиник и диагностических центр
+ ов\, но в основном врачи.\nЧто делать: Точ
+ ечный нетворкинг с владельцами диагнос
+ тических центров: CRM и AI для клиник.\nКак 
+ попасть: Регистрация через сайт конгрес
+ са aocr2027.uz\; условия проверить там.\nОрган
+ изатор: Оргкомитет AOCR 2027\nhttps://aocr2027.uz/ru/trav
+ el
+TRANSP:TRANSPARENT
+URL:https://aocr2027.uz/ru/travel
+END:VEVENT
+BEGIN:VEVENT
+UID:e46ac9697f73@event-radar.w2w
+DTSTAMP:20261231T033431Z
+DTSTART:20270429T033000Z
+DTEND:20270429T063000Z
+SUMMARY:🎯 IFN Uzbekistan Forum 2027: дата 29 апреля подт
+ верждена
+LOCATION:Площадка не указана (в строке даты: 
+ Uzbekistan Banking Association)\, Ташкент
 DESCRIPTION:Шанс лидов: 4/5 · форум · по регистр
  ации · Бесплатно для одобренных делегат
- ов\; вендоры и поставщики услуг могут пл
- атить взнос\nКто в зале: Топ-менеджеры ба
- нков\, институциональные инвесторы\, рег
- уляторы\, участники исламских финансов\n
- Почему: Банки запускают исламские проду
- кты: им нужны системы\, интеграции и авто
- матизация.\nЧто делать: Нетворкинг с бан
- ками: разработка и AI-агенты под новые пр
- одукты и комплаенс.\nКак попасть: register.redm
- oneyevents.com/ifnuzbekistan2027. Заявка на одобрение\; 
- дедлайн не указан.\nОрганизатор: REDmoney Event
- s (с Ассоциацией банков Узбекистана)\nhttps:
- //redmoneyevents.com/event/ifnuzbekistan2027/
+ ов\; вендорам и коммерческим участникам 
+ возможна плата\nКто в зале: Топ-менеджер
+ ы банков\, институциональные инвесторы\,
+  регуляторы (исламские финансы)\nПочему: 
+ Банки и финорганизации запускают новые 
+ продукты и нуждаются в IT-разработке.\nЧт
+ о делать: Нетворкинг с банками: AI-агенты\
+ , CRM и автоматизация под исламские проду
+ кты.\nКак попасть: Заявка на register.redmoneyevents
+ .com/ifnuzbekistan2027. W2W могут счесть платным вен
+ дором.\nОрганизатор: REDmoney Events\nhttps://register.re
+ dmoneyevents.com/ifnuzbekistan2027
 TRANSP:TRANSPARENT
-URL:https://redmoneyevents.com/event/ifnuzbekistan2027/
+URL:https://register.redmoneyevents.com/ifnuzbekistan2027
 END:VEVENT
 BEGIN:VEVENT
 UID:d87c4e5972c5@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270515
 SUMMARY:🤝 Power Uzbekistan 2027 (20-я выставка энергет
@@ -1207,7 +1252,7 @@ URL:https://www.advantour.com/us/uzbekistan/tashkent/exhibitions/power-uz
 END:VEVENT
 BEGIN:VEVENT
 UID:754da733a1ff@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270515
 SUMMARY:🎯 OGU 2027 — 29-я выставка нефти и газа 
@@ -1229,7 +1274,7 @@ URL:https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions/ogu.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:e6c199222c51@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270515
 SUMMARY:🎯 Uzbekistan Energy Week 2027 (исправление: с 12 
@@ -1250,7 +1295,7 @@ URL:https://iteca.uz/en/calendar-of-events
 END:VEVENT
 BEGIN:VEVENT
 UID:f1693982eb85@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270515
 SUMMARY:🤝 Green Energy Technology Central Asia (GETCA) 2027
@@ -1271,7 +1316,7 @@ URL:https://expomap.ru/expo/green-energy-technology-central-asia-getca/
 END:VEVENT
 BEGIN:VEVENT
 UID:12d02bd6cade@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270515
 SUMMARY:🎯 Uzbekistan Energy Week 2027
@@ -1293,7 +1338,7 @@ URL:https://www.eventseye.com/fairs/f-uew-uzbekistan-energy-week-33420-1.
 END:VEVENT
 BEGIN:VEVENT
 UID:8336ac40af2d@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270521
 SUMMARY:🎯 TextileExpo Uzbekistan Spring 2027
@@ -1317,7 +1362,7 @@ URL:https://textileexpo.uz/en/press-releases/textileexpo-uzbekistan-a-dir
 END:VEVENT
 BEGIN:VEVENT
 UID:07eda2640554@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270523
 SUMMARY:🤝 CAEx Mebel & Decor 2027 — выставка мебели и
@@ -1339,7 +1384,7 @@ URL:https://www.advantour.com/uzbekistan/tashkent/exhibitions/mebeldecor.
 END:VEVENT
 BEGIN:VEVENT
 UID:86d0a39907da@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:🤝 Код ИБ. Ташкент 2027
@@ -1361,7 +1406,7 @@ URL:https://expomap.ru/conference/kod-ib-tashkent/
 END:VEVENT
 BEGIN:VEVENT
 UID:a9728a90e601@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270528
 SUMMARY:🔥 Международный ПЛАС-Форум Digital Uzbek
@@ -1385,29 +1430,31 @@ URL:https://uz.cafdf.org/en
 END:VEVENT
 BEGIN:VEVENT
 UID:6445e02780ed@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270528
-SUMMARY:🎯 CAFD Forum Uzbekistan 2027 (финтех и digital)
+SUMMARY:🔥 CAFD Forum Uzbekistan 2027: уточнение услови
+ й участия
 LOCATION:AZIMUT Grand Hotel Tashkent\, Ташкент
-DESCRIPTION:Шанс лидов: 4/5 · форум · по регистр
- ации · Банки\, МФО\, ритейл — бесплатно\; 
- поставщики-резиденты — 350 EUR (проверить)\
- nКто в зале: Банки\, МФО\, ритейл-компании\
- , поставщики технологий\nПочему: Банки\, 
- МФО и ритейл в одном зале с поставщиками
-  решений.\nЧто делать: Купить делегатски
- й пакет и назначить B2B-встречи по AI-агент
- ам поддержки и взыскания.\nКак попасть: Р
- егистрация на reg.cafdf.org\; W2W идёт как поста
- вщик. Дедлайн не указан.\nОрганизатор: Tren
- ds Market Support\nhttps://uz.cafdf.org/en
+DESCRIPTION:Шанс лидов: 5/5 · форум · платный · 
+ Поставщики: €350 резиденты РУз\, €690 нере
+ зиденты\; банкам\, МФО и ритейлу бесплатн
+ о\nКто в зале: Регуляторы\, банки\, МФО\, ри
+ тейл\, телеком\, IT и финтех\; заявлено 2000+ 
+ участников\nПочему: Банки\, МФО и ритейл 
+ приходят бесплатно: много заказчиков с 
+ бюджетом.\nЧто делать: Участие как поста
+ вщик за €350: встречи с банками и МФО\, дем
+ о AI-агентов.\nКак попасть: Регистрация на
+  uz.cafdf.org\; ранняя дешевле. На сайте встреч
+ алась и дата 7–8.04\, уточнить.\nОрганизато
+ р: Trends Market Support\nhttps://uz.cafdf.org/en
 TRANSP:TRANSPARENT
 URL:https://uz.cafdf.org/en
 END:VEVENT
 BEGIN:VEVENT
 UID:181c798c3d44@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:🎯 Intelligent Building Expo Tashkent 2027
@@ -1427,7 +1474,7 @@ URL:https://caexuzbekistan.com/events?language=en
 END:VEVENT
 BEGIN:VEVENT
 UID:14ccd3ed29e4@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:🤝 Plast and Mould Central Asia 2027
@@ -1447,7 +1494,7 @@ URL:https://caexuzbekistan.com/events?language=en
 END:VEVENT
 BEGIN:VEVENT
 UID:99a93bf50d62@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:🤝 HOME DECO & CARE CHEMICALS UZ 2027
@@ -1467,8 +1514,26 @@ TRANSP:TRANSPARENT
 URL:https://expomap.ru/expo/home-deco-care-chemicals-uz/
 END:VEVENT
 BEGIN:VEVENT
+UID:2b7ad864eee3@event-radar.w2w
+DTSTAMP:20261231T033431Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:· Promotors Show Samarqand 2027
+LOCATION:SOF Expo\, Самарканд
+DESCRIPTION:Шанс лидов: 2/5 · выставка · по реги
+ страции\nКто в зале: Состав аудитории по 
+ проверенной странице не ясен\nПочему: По
+ льза для W2W не подтверждена: сначала про
+ верить тематику\nЧто делать: Ехать тольк
+ о если тематика окажется деловой\nКак по
+ пасть: Условия на странице не указаны\nО
+ рганизатор: SOF Expo\nhttps://www.sofexpo.uz/ru/promotors-show/
+TRANSP:TRANSPARENT
+URL:https://www.sofexpo.uz/ru/promotors-show/
+END:VEVENT
+BEGIN:VEVENT
 UID:bfd28209d4ed@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270605
 SUMMARY:🎯 FoodWeek Uzbekistan 2027
@@ -1488,7 +1553,7 @@ URL:https://expomap.ru/expo/foodweek-uzbekistan/
 END:VEVENT
 BEGIN:VEVENT
 UID:7fdd0dd90a8b@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270605
 SUMMARY:🎯 HoReCa Uzbekistan 2027
@@ -1508,56 +1573,104 @@ TRANSP:TRANSPARENT
 URL:https://expomap.ru/expo/horeca-uzbekistan/
 END:VEVENT
 BEGIN:VEVENT
+UID:cfd05b73db1e@event-radar.w2w
+DTSTAMP:20261231T033431Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270612
+SUMMARY:🎯 CAMCA Regional Forum 2027
+LOCATION:не объявлена\, Ташкент
+DESCRIPTION:Шанс лидов: 4/5 · форум · по регистр
+ ации\nКто в зале: Политики\, предпринимат
+ ели\, инвесторы\, руководители бизнеса и 
+ молодые специалисты стран CAMCA\nПочему: М
+ еждународная деловая аудитория: предпр
+ иниматели\, инвесторы и люди\, принимающ
+ ие решения\, в одном зале.\nЧто делать: Не
+ творкинг: кейс AI-агентов и «второго мозг
+ а»\, встречи с собственниками и инвестор
+ ами.\nКак попасть: Порядок участия и взно
+ с на главной не указаны. Запросить через
+  раздел Contact на camcaforum.org.\nОрганизатор: CAMCA
+  Regional Forum\nhttps://camcaforum.org/
+TRANSP:TRANSPARENT
+URL:https://camcaforum.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:334c770a36f6@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270618
 SUMMARY:🔥 VI Ташкентский международный инв
- естиционный форум (TIIF 2027)
-LOCATION:Congress Hall (Tashkent City) и ещё две площадки\
- , Ташкент
+ естиционный форум (TIIF 2027): уточнены цена 
+ и площадка
+LOCATION:Congress Hall (Tashkent City)\; выставка — Humo Arena\
+ ; Eco Expo — CAEx\, Ташкент
 DESCRIPTION:Шанс лидов: 5/5 · форум · платный · $
- 500 до 30.04.2027\; $700 с 01.05 по 07.06\nКто в зале: Ми
- нистры\, госзаказчики\, фонды\, банки раз
- вития\, корпорации\, собственники\nПочем
- у: Максимальная концентрация госзаказч
- иков\, инвесторов и крупного бизнеса.\nЧт
- о делать: Заранее назначить встречи\; ке
- йсы AI для госсектора и компаний\, поиск п
- артнёров.\nКак попасть: Регистрация на tii
- f.online ещё не была открыта\; ранний тариф д
- о 30 апреля.\nОрганизатор: Оргкомитет TIIF\nh
- ttps://tiif.online/
+ 500 при регистрации до 30.04.2027\; $700 с 1.05 по 6.0
+ 6.2027\nКто в зале: Правительственные делег
+ ации\, инвесторы\, международные финорга
+ низации\, компании\nПочему: Госзаказчики
+ \, собственники и инвесторы с бюджетами 
+ в одном месте\nЧто делать: Заранее назна
+ чить встречи с компаниями из проектов ф
+ орума\; предлагать AI-агентов и CRM\nКак поп
+ асть: tiif.online/registration\; до 30.04 дешевле на $200\
+ , оплата не позже 6.06\nОрганизатор: Минист
+ ерство инвестиций\, промышленности и то
+ рговли РУз (оргкомитет TIIF)\nhttps://tiif.online/
 TRANSP:TRANSPARENT
 URL:https://tiif.online/
 END:VEVENT
 BEGIN:VEVENT
 UID:046a60580991@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270618
-SUMMARY:🔥 VI Tashkent International Investment Forum (TIIF 2027)
-LOCATION:Congress Hall (Tashkent City)\, Humo Arena\, CAEx\, Ташкен
- т
+SUMMARY:🔥 VI Tashkent International Investment Forum (TIIF 2027): ут
+ очнение цен и регистрации
+LOCATION:Congress Hall и International Business Center (Tashkent City)\,
+  Humo Arena\, CAEx\, Ташкент
 DESCRIPTION:Шанс лидов: 5/5 · форум · платный · $
- 500 до 30.04.2027\; $700 с 01.05 по 07.06\nКто в зале: Пр
- авительство\, инвесторы\, банки развития
- \, корпорации\; заявлено 8000+ участников\nП
- очему: Главная площадка года: госзаказч
- ики\, крупные собственники и иностранны
- е компании с бюджетами.\nЧто делать: B2B/B2G-
- встречи: цифровизация для ведомств и ко
- мпаний\, входящих в РУз. Готовить список 
- заранее.\nКак попасть: Регистрация ещё н
- е открыта (форма на tiif.online). Ранний тариф 
- до 30.04\; info@tiif.online.\nОрганизатор: Оргкомит
- ет TIIF\nhttps://www.tiif.online/about-forum/faq
+ 500 при регистрации до 30.04.2027\; $700 с 01.05 по 06
+ .06.2027\nКто в зале: Инвесторы\, министры и г
+ лавы агентств\, CEO\, институты развития\, B
+ 2B/B2G-встречи\nПочему: Самая денежная ауди
+ тория периода: госзаказчики\, крупный би
+ знес и инвесторы.\nЧто делать: Заранее на
+ значить B2B/B2G-встречи\; предлагать AI и авт
+ оматизацию под инвестпроекты.\nКак попа
+ сть: Регистрация открыта на tiif.online. Деше
+ вле до 30.04\; оплата не позже 06.06.2027.\nОрган
+ изатор: Министерство инвестиций\, промы
+ шленности и торговли РУз\nhttps://tiif.online/partic
+ ipants/general-participants
 TRANSP:TRANSPARENT
-URL:https://www.tiif.online/about-forum/faq
+URL:https://tiif.online/participants/general-participants
+END:VEVENT
+BEGIN:VEVENT
+UID:ccb1ce03bbe4@event-radar.w2w
+DTSTAMP:20261231T033431Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:🤝 Eco Expo Central Asia 2027
+LOCATION:CAEx Uzbekistan\, Ташкент
+DESCRIPTION:Шанс лидов: 3/5 · выставка · по реги
+ страции\nКто в зале: Экотех-компании\, пр
+ омышленность\, госорганы экологии\nПоче
+ му: Промышленные компании и госструктур
+ ы\; идёт в те же даты\, что и TIIF\nЧто делать
+ : Зайти в дни TIIF: предлагать мониторинг\, 
+ отчётность и автоматизацию\nКак попасть
+ : Условия регистрации на проверенных ст
+ раницах не указаны\, уточнить у организа
+ тора\nОрганизатор: Business Congress Management Corp (по
+  Showsbee)\nhttps://gov.uz/en/eco/news/view/184267
+TRANSP:TRANSPARENT
+URL:https://gov.uz/en/eco/news/view/184267
 END:VEVENT
 BEGIN:VEVENT
 UID:d035c9c46d18@event-radar.w2w
-DTSTAMP:20261228T184332Z
+DTSTAMP:20261231T033431Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:🎯 ECOM & RETAIL EXPO Samarkand 2027
